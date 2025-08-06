@@ -1,4 +1,3 @@
-import {TitleComponent} from "../../common/components/TitleComponent/TitleComponent.jsx";
 import {Button} from "../../common/components/Button/Button.jsx";
 import {AppConstant} from "../../common/components/AppConstant.jsx";
 import style from "./HomePage.module.css";
