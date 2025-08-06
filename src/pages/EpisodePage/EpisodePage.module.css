@@ -1,0 +1,15 @@
+.pageContainer {
+    width: 1400px;
+    margin: 0 auto 50px;
+}
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+.link {
+    &:visited {
+        color: inherit;
+        text-decoration: none;
+    }
+}
